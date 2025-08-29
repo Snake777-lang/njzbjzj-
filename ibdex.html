@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-r from-indigo-900 to-pink-800">
+
+    <div class="bg-white bg-opacity-10 backdrop-blur-md p-8 rounded-xl shadow-md w-full max-w-md text-white">
+        <h2 class="text-3xl font-bold text-center mb-6">Register</h2>
+
+        <form>
+            <div class="mb-4">
+                <label class="block mb-1">Username</label>
+                <div class="flex items-center bg-white bg-opacity-10 rounded-full px-4 py-2">
+                    <svg class="w-5 h-5 mr-2 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M5.121 17.804A9 9 0 1118.88 6.196a9 9 0 01-13.758 11.608z" />
+                    </svg>
+                    <input id="text1" type="text" placeholder="Username" class="bg-transparent w-full focus:outline-none" />
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <label class="block mb-1">Email</label>
+                <div class="flex items-center bg-white bg-opacity-10 rounded-full px-4 py-2">
+                    <svg class="w-5 h-5 mr-2 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M16 12l-4-4-4 4m0 0l4 4 4-4m-4-4v8" />
+                    </svg>
+                    <input id="text2" type="email" placeholder="Email" class="bg-transparent w-full focus:outline-none" />
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <label class="block mb-1">Password</label>
+                <div class="flex items-center bg-white bg-opacity-10 rounded-full px-4 py-2">
+                    <svg class="w-5 h-5 mr-2 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 15v2m0-6a4 4 0 00-4 4v1h8v-1a4 4 0 00-4-4z" />
+                    </svg>
+                    <input id="text3" type="password" placeholder="Password" class="bg-transparent w-full focus:outline-none" />
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <label class="block mb-1">Confirm Password</label>
+                <div class="flex items-center bg-white bg-opacity-10 rounded-full px-4 py-2">
+                    <svg class="w-5 h-5 mr-2 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 15v2m0-6a4 4 0 00-4 4v1h8v-1a4 4 0 00-4-4z" />
+                    </svg>
+                    <input  id="text4" type="password" placeholder="Confirm Password"
+                        class="bg-transparent w-full focus:outline-none" />
+                </div>
+            </div>
+
+            <button id="btn" type="submit"
+                class="w-full py-2 bg-white text-purple-700 font-semibold rounded-full hover:bg-gray-100 transition">
+                Register
+            </button>
+        </form>
+
+        <p class="mt-4 text-center text-sm">Already have an account?
+            <a href="index.html" class="text-white underline">Login</a>
+        </p>
+    </div>
+    <script src="./ibdex.js"></script>
+</body>
+
+</html>
